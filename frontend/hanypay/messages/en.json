@@ -1,0 +1,404 @@
+{
+    "homePage": {
+        "title": "Welcome to hanypay central africa",
+        "description": "Transform your experience with HanyPay, a subsidiary of HanyPay Global. Use AK LUMI currency to make secure transactions and access a world of opportunities.",
+        "signIn": "Sign In",
+        "createAccount": "Sign Up",
+        "trustUs": "They trust us",
+        "whatIsHanypay": "What is Hanypay ?",
+        "whatIsHanypayDesc": "At Hanypay, we're revolutionizing the way you handle transactions with our advanced payment gateway tailored specifically for AKL currency. Say goodbye to the hassle of traditional banking systems and embrace the future of finance with our intuitive AKL wallet integration.",
+        "whyUseHanypay": "Why use Hanypay ?",
+        "buyAklumi": {
+            "title": "Buy AK LUMI instantly with Mobile Money!",
+            "description": "Convert your FCFA into AK LUMI in just a few clicks with Orange Money or MTN MoMo.",
+            "features": {
+                "instant": {
+                    "title": "Instant transaction",
+                    "desc": "Receive your AK LUMI within minutes of payment."
+                },
+                "security": {
+                    "title": "Guaranteed security",
+                    "desc": "Your payments are processed securely via Mobile Money networks."
+                },
+                "easy": {
+                    "title": "Easy to use",
+                    "desc": "Buy your AK LUMI in just a few clicks."
+                }
+            }
+        },
+        "hanymarket": {
+            "title": "Hanymarket: The market of the future!",
+            "description": "Buy and sell all kinds of items (phones, agricultural products, electronics, etc.) with AK Lumi.",
+            "features": {
+                "prices": {
+                    "title": "Attractive prices",
+                    "desc": "Take advantage of lower prices than on the usual market."
+                },
+                "sellers": {
+                    "title": "Approved sellers",
+                    "desc": "Buy with confidence from approved sellers."
+                },
+                "payment": {
+                    "title": "Secure payment",
+                    "desc": "Money is transferred only after delivery has been confirmed."
+                }
+            },
+            "comingSoon": {
+                "title": "Coming Soon",
+                "description": "We are currently working on launching Hanymarket. Come back soon to discover our new marketplace platform!"
+            }
+        },
+        "buySell": {
+            "title": "Buy and Sell AK Lumi with Ease!",
+            "description": "A B2B solution for buying and selling AK Lumi between users.",
+            "features": {
+                "fast": {
+                    "title": "Fast and Efficient",
+                    "desc": "Simple and instant transactions."
+                },
+                "secure": {
+                    "title": "Secure",
+                    "desc": "Ensuring the safety of every exchange."
+                },
+                "flexible": {
+                    "title": "Flexible",
+                    "desc": "Available to all AK Lumi users."
+                }
+            }
+        }
+    },
+    "button": {
+        "signIn": "Sign In",
+        "signUp": "Sign Up",
+        "logOut": "Log Out"
+    },
+    "header": {
+        "brand": "hanypay central africa",
+        "menu": {
+            "home": "Home",
+            "hanymarket": "Hanymarket",
+            "hanychange": "Hanychange",
+            "about": "About",
+            "contact": "Contact"
+        },
+        "dashboard": "Dashboard",
+        "signIn": "Sign In"
+    },
+    "footer": {
+        "brand": "hanypay central africa",
+        "description": "Hanypay is a leading provider of online payment processing, and merchant solutions. Our mission is to make electronic payments seamless and accessible for businesses of all sizes.",
+        "followUs": "Follow Us",
+        "legal": {
+            "title": "Legal",
+            "terms": "Terms of use",
+            "privacy": "Privacy Policy"
+        },
+        "copyright": "© {year} Hanypay Central Africa. All rights reserved."
+    },
+    "hanychange": {
+        "title": "Buy AK LUMI",
+        "subtitle": "Use your XAF via Orange Money or MTN MoMo to get AK LUMI instantly, wherever you are."
+    },
+    "changeCard": {
+        "title": "How much do you want to convert?",
+        "description": "Enter the amount in XAF to see how much LUMI you will receive.",
+        "dailyRate": "Daily rate: {rate}",
+        "form": {
+            "sendAmount": {
+                "label": "Amount to send",
+                "placeholder": "0.00",
+                "currency": "XAF",
+                "error": "Minimum value: 17000 XAF"
+            },
+            "receiveAmount": {
+                "label": "Amount to receive",
+                "placeholder": "0.00",
+                "currency": "AKL"
+            },
+            "account": {
+                "label": "AKL account number",
+                "placeholder": "Your account number",
+                "error": "Invalid account number"
+            },
+            "email": {
+                "label": "Email address",
+                "placeholder": "Your email address",
+                "error": {
+                    "required": "Email is required",
+                    "invalid": "Invalid email address!"
+                }
+            },
+            "phone": {
+                "label": "Phone number",
+                "placeholder": "Your Phone number"
+            },
+            "paymentMethod": {
+                "placeholder": "OPT",
+                "orange": "Orange Money",
+                "mtn": "MTN Mobile Money"
+            },
+            "submit": "Send"
+        }
+    },
+    "about": {
+        "title": "WHAT IS HANYPAY CENTRAL AFRICA?",
+        "description": "HanyPay is a Ghanaian fintech company that provides payment processing services to businesses in Ghana, Africa, and seamless transactions with individuals, corporate organizations, global merchants, and governments. Its headquarters are in Ghana, and global offices are being opened.",
+        "mission": {
+            "title": "OUR MISSION",
+            "description": "At HanyPay Central Africa, our mission is to empower African families and the diaspora worldwide by providing seamless online money transfer and digital payment services. We strive to enhance financial inclusion through cutting-edge technology, ensuring real-time access to working capital in AKL Lumi for our registered members, as we guide Africa into the Fourth Industrial Revolution."
+        },
+        "vision": {
+            "title": "OUR VISION",
+            "description": "Our vision at HanyPay Central Africa is to lead Africa into a new era of frictionless and painless payments, leveraging cutting-edge technology developed with everyone in mind. We envision a future where every individual can enjoy the convenience of modern payment solutions at their fingertips, fostering economic growth and prosperity across the continent and beyond."
+        },
+        "competitiveEdge": {
+            "title": "Our Competitive Edge",
+            "description": "HanyPay's competitive edge lies in its focus on providing solutions tailored to Africans and diaspora families, combined with its commitment to leveraging cutting-edge technology to deliver seamless and efficient payment services. Unlike traditional market players, HanyPay offers:",
+            "features": {
+                "inclusiveness": {
+                    "title": "Financial Inclusion",
+                    "description": "HanyPay prioritizes financial inclusion by providing access to working capital in AKL Lumi, addressing the needs of underserved communities and individuals who may not have access to traditional banking services"
+                },
+                "technology": {
+                    "title": "Cutting-Edge Technology",
+                    "description": "HanyPay utilizes proven technology developed with everyone in mind, ensuring real-time access to one-click payment solutions. By automatically routing payments through optimal channels, HanyPay achieves industry-leading transaction success rates, offering clients a seamless payment experience"
+                },
+                "global": {
+                    "title": "Global Reach",
+                    "description": "By focusing on serving Africans and diaspora families worldwide, HanyPay has established strategic partnerships with industry leaders, enabling it to offer global payment solutions with localized expertise and support."
+                },
+                "innovation": {
+                    "title": "Commitment to Innovation",
+                    "description": "HanyPay is at the forefront of Africa's participation in the Fourth Industrial Revolution, driving innovation and technological advancement in the fintech industry. By continuously evolving and adapting to the changing needs of its clients, HanyPay remains a trusted partner for modern, frictionless payments in Africa and beyond."
+                }
+            }
+        },
+        "objectives": {
+            "title": "Our Objectives",
+            "features": {
+                "transfer": {
+                    "title": "Seamless Money Transfer",
+                    "description": "Provide seamless online money transfer and digital payment services to Africans and diaspora families worldwide."
+                },
+                "inclusiveness": {
+                    "title": "Financial Inclusion",
+                    "description": "Offer working capital in AKL Lumi to registered members, promoting financial inclusion and economic empowerment."
+                },
+                "technology": {
+                    "title": "Industry-Leading Technology",
+                    "description": "Leverage industry-leading technology to ensure the highest transaction success rates and optimal payment routing for our clients."
+                },
+                "innovation": {
+                    "title": "Driving Innovation",
+                    "description": "Be a catalyst for Africa's participation in the Fourth Industrial Revolution, driving innovation and technological advancement in the fintech industry."
+                }
+            }
+        }
+    },
+    "contact": {
+        "title": "Contact Us",
+        "description": "Our customer support teams are standing by to answer all your queries about AK LUMI and HanyPay Central Africa.",
+        "form": {
+            "name": {
+                "placeholder": "Your name",
+                "error": "Name is required"
+            },
+            "email": {
+                "placeholder": "Your email",
+                "error": {
+                    "required": "Email is required",
+                    "invalid": "Invalid email address"
+                }
+            },
+            "message": {
+                "placeholder": "Your message",
+                "error": "Please enter your message"
+            },
+            "submit": "Send message"
+        },
+        "info": {
+            "address": {
+                "title": "Address",
+                "value": "Cameroon, Yaounde, Messamendongo, Cité De La Paix."
+            },
+            "email": {
+                "title": "Email",
+                "value": "hanypaycameroun@gmail.com"
+            },
+            "phone": {
+                "title": "Phone",
+                "value": "+237 656 77 98 09"
+            }
+        }
+    },
+    "auth": {
+        "login": {
+            "welcome": "Welcome back!",
+            "description": "Sign in to access your account and enjoy all our payment services.",
+            "title": "Sign in",
+            "form": {
+                "email": {
+                    "placeholder": "Email",
+                    "error": {
+                        "required": "Email is required",
+                        "invalid": "Invalid email address"
+                    }
+                },
+                "password": {
+                    "placeholder": "Password",
+                    "error": "Password is required"
+                },
+                "forgotPassword": "Forgot password?",
+                "submit": "Sign in",
+                "noAccount": "You don't have an account?",
+                "signUp": "Sign up"
+            }
+        },
+        "register": {
+            "welcome": "Create an account",
+            "description": "Join HanyPay and access all our innovative payment services.",
+            "form": {
+                "country": {
+                    "placeholder": "Select your country",
+                    "error": "Country is required"
+                },
+                "firstName": {
+                    "placeholder": "First name",
+                    "error": "First name is required"
+                },
+                "lastName": {
+                    "placeholder": "Last name",
+                    "error": "Last name is required"
+                },
+                "email": {
+                    "placeholder": "Email",
+                    "error": {
+                        "required": "Email is required",
+                        "invalid": "Invalid email address"
+                    }
+                },
+                "phone": {
+                    "placeholder": "Phone number",
+                    "error": "Phone number is required"
+                },
+                "password": {
+                    "placeholder": "Password",
+                    "error": "Password must be at least 8 characters long"
+                },
+                "confirmPassword": {
+                    "placeholder": "Confirm Password",
+                    "error": {
+                        "required": "Confirm password is required",
+                        "match": "Passwords do not match"
+                    }
+                },
+                "submit": "Create account",
+                "hasAccount": "You already have an account?",
+                "signIn": "Sign in",
+                "countries": {
+                    "cameroon": "Cameroon",
+                    "centralAfricanRepublic": "Central African Republic",
+                    "congo": "Congo",
+                    "equatorialGuinea": "Equatorial Guinea",
+                    "gabon": "Gabon",
+                    "chad": "Chad"
+                }
+            }
+        }
+    },
+    "policies": {
+        "title": "Legal, Terms & Conditions and Privacy Policy",
+        "introduction": "Hanypay Ghana Limited (\"Hanypay\", \"Company\", \"we\", \"us\" or \"our\") offers an online payment platform that allows Users to make seamless, stress-free payments online for desired goods and services. At Hanypay we are committed to protecting the privacy and security of our consumers' and users' personal data. We are committed to transparency, accountability, and confidentiality of your personal data. This is why our Privacy and Cookie Policy (\"Privacy Policy\") describes how we collect, use, store, share, and protect Personal Data from Website Visitors, Hanypay Users, and/or Vendors (\"Data Subjects\") who engage with our services. It applies to our website and all related sites, applications, services and tools (collectively, our \"Services\").",
+        "privacy": {
+            "title": "Privacy Policy",
+            "description": "Our Privacy Policy describes how we collect, use, store, share, and protect Personal Data from Website Visitors, Hanypay Users, and/or Vendors who engage with our services.",
+            "collection": {
+                "title": "Collection of Data",
+                "description": "The Personal Data we collect depends on how you interact with us, the services you use, and the choices you make.",
+                "personalData": "Personal Data You Provide Directly",
+                "automaticData": "Automatically Collected Personal Data",
+                "thirdPartyData": "Personal Data from Third Parties"
+            },
+            "usage": {
+                "title": "Data Usage",
+                "description": "We use your personal data to provide, maintain, and improve our services.",
+                "processing": "Processing transactions and payments",
+                "communication": "Communicating about our services",
+                "improvement": "Improving our services and user experience"
+            },
+            "sharing": {
+                "title": "Data Sharing",
+                "description": "We may share your personal data in the following circumstances:",
+                "serviceProviders": "With our service providers",
+                "businessPartners": "With our business partners",
+                "legalRequirements": "To comply with legal obligations"
+            }
+        },
+        "terms": {
+            "title": "Terms of Use",
+            "description": "By using this website and/or our services, you agree to these Terms of Use.",
+            "usage": {
+                "title": "Service Usage",
+                "description": "Our website and services are provided \"as is\" without any express, implied and/or statutory warranties.",
+                "restrictions": "Usage Restrictions",
+                "obligations": "User Obligations",
+                "termination": "Service Termination"
+            },
+            "accounts": {
+                "title": "User Accounts",
+                "description": "Rules regarding the creation and use of user accounts:",
+                "registration": "Registration and verification",
+                "security": "Account security",
+                "termination": "Account termination"
+            }
+        },
+        "acceptableUse": {
+            "title": "Acceptable Use Policy",
+            "description": "By accessing or using Hanypay, you agree to comply with the terms and conditions of this Acceptable Use Policy.",
+            "restrictions": {
+                "title": "Restricted Activities",
+                "description": "You may not use Hanypay in connection with any product, service, transaction, or activity that:",
+                "illegal": "Violates any law or government regulation",
+                "fraudulent": "Is fraudulent, deceptive, unfair, or predatory",
+                "harmful": "Causes or threatens reputational damage to us",
+                "unauthorized": "Unauthorized access to systems or data",
+                "misuse": "Misuse of services"
+            },
+            "consequences": {
+                "title": "Consequences of Violations",
+                "description": "In case of violation of this policy, we may take the following actions:",
+                "warning": "Warning",
+                "suspension": "Temporary account suspension",
+                "termination": "Permanent account termination"
+            }
+        },
+        "dataProcessing": {
+            "title": "Data Processing",
+            "description": "We process your personal data in accordance with applicable data protection laws.",
+            "rights": {
+                "title": "Your Rights",
+                "description": "You have certain rights regarding your personal data:",
+                "access": "Right to access your data",
+                "rectification": "Right to rectification of your data",
+                "deletion": "Right to erasure of your data",
+                "restriction": "Right to restriction of processing",
+                "portability": "Right to data portability",
+                "objection": "Right to object to processing"
+            },
+            "security": {
+                "title": "Data Security",
+                "description": "We implement appropriate security measures to protect your data:",
+                "encryption": "Encryption of sensitive data",
+                "access": "Strict access control",
+                "monitoring": "Continuous system monitoring"
+            }
+        },
+        "contact": {
+            "title": "Contact Information",
+            "description": "If you have any questions relating to this Privacy Policy or would like to find out more about exercising your data protection rights, please contact our Data Protection Supervisor:",
+            "address": "Hanypay Ghana Ltd, Plot # 3 Behind Home Supermarket, Off Dawhenya Devtraco, Road Community 25 estate Junction",
+            "email": "Email: dpo@hanypay.co",
+            "phone": "Phone: +233 XX XXX XXXX"
+        }
+    }
+}
